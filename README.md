@@ -24,4 +24,4 @@ Python · pandas · C# · .NET · JavaScript · HTML · CSS · Git
 
 ### Contato
 
-[E-mail](mailto:jhonatanalvespessoal@gmail.com) · [Portfólio](https://portfolio-two-red.vercel.app)
+[E-mail](mailto:jhonatanalvespessoal@gmail.com) · [Portfólio](https://portfolio-two-red.vercel.app) · [Instagram](https://www.instagram.com/jhony_404/)
