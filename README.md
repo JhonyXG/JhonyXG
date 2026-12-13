@@ -1,45 +1,27 @@
-# 👋 Bem-vindo(a) ao meu perfildev
+# Jhonatan Alves
 
+Desenvolvo automações e sistemas internos. No trabalho uso **Python**; nos estudos, meu foco é **C# e .NET**.
 
----
+### No trabalho
 
-### 🚀 Sobre mim
+Sistema de logística e manutenção de frotas para o setor agrícola, em uso diário e feito em dupla:
 
-Atualmente trabalho com **análise de dados e automação de processos utilizando Python**, mas meu grande foco e paixão é o desenvolvimento de sistemas com **C#**. Tenho uma base sólida em tecnologias Web e estou sempre em busca de otimizar fluxos de trabalho através do código.
+- robôs em Python que baixam os relatórios e tratam os dados
+- painéis web de frota, produção e custo
+- apps de celular para o campo, que funcionam sem internet
 
----
+O código é privado, mas posso explicar como funciona.
 
-### 🛠️ Tecnologias e Ferramentas
+### Projetos abertos
 
-#### **Foco Principal & Desenvolvimento**
-<div style="display: inline_block">
-  <img align="center" alt="C#" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg">
-  <img align="center" alt="DotNet" height="40" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg">
-</div>
+- [Leitura de dados com pandas](https://github.com/JhonyXG/Lendo-dados-usando-pandas): CSV, Excel e Google Sheets, com mais de 63 mil registros de emissões de CO2
+- [One Piece](https://github.com/JhonyXG/Projeto-One-Piece): página interativa em HTML, CSS e JavaScript ([ver no ar](https://jhonyxg.github.io/Projeto-One-Piece/))
+- [Controle de estoque](https://github.com/JhonyXG/Stock-): aplicação de console em C#
 
-#### **Dados & Automação (Uso Profissional)**
-<div style="display: inline_block">
-  <img align="center" alt="Python" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Pandas" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg">
-  <img align="center" alt="NumPy" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg">
-</div>
+### Ferramentas
 
-#### **Frontend & Base Web**
-<div style="display: inline_block">
-  <img align="center" alt="HTML5" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS3" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JS" height="40" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-</div>
+Python · pandas · C# · .NET · JavaScript · HTML · CSS · Git
 
----
+### Contato
 
-### 🌐 Entre em contato comigo!
-
-<div align="center">
-  <a href="https://www.instagram.com/jhony_4o4/" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
-  </a>
-  <a href="mailto:jhonatanalvespessoal@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</div>
+[E-mail](mailto:jhonatanalvespessoal@gmail.com) · [Portfólio](https://portfolio-two-red.vercel.app)
